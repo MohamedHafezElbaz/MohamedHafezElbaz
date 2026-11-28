@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true"
+<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true](https://www.shawnmayzes.com/articles/mastering-claude-code-ai-coding-assistant.png)"
      width="60%"
      alt="Hello Coders"/>
 
