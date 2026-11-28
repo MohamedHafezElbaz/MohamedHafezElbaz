@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true](https://www.shawnmayzes.com/articles/mastering-claude-code-ai-coding-assistant.png)"
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true"
      width="60%"
      alt="Hello Coders"/>
 
@@ -19,7 +19,7 @@
 
 Building modern, responsive, and user-friendly web applications.
 
-<img src="https://komarev.com/ghpvc/?username=MohamedHafezElbaz&style=flat-square&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://images.openai.com/static-rsc-4/MkjF8RZ1q9MKmtbXQxUR7LusXZQhbqs_ipxF9FcT0HhKl3vxmrVE3jqcnRivqD-mwG74i_RgGuuV_21olhHXc7RVQPFYRVEvb5KYwjBnIGjre3GiwCDB680lC8g2xt9pprDR8nU0PpV67i8HHwg66beNvrZeEPYgW1XGvxAnsFg?purpose=inline" alt="Profile Views"/>
 
 </div>
 
