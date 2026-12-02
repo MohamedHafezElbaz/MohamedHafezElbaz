@@ -11,7 +11,7 @@
 
 # Hi there, I'm Mohamed Hafez 👋
 
-### Frontend Developer | React & TypeScript
+### Frontend Software Engineer | React & TypeScript
 
 Building modern, responsive, and user-friendly web applications.
 
